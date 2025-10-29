@@ -1,0 +1,17 @@
+
+CREATE DATABASE ArtikuDB;
+
+USE ArtikuDB;
+
+CREATE TABLE [dbo].[Table] (
+    [Id]            INT             IDENTITY (1, 1) NOT NULL,
+    [Emertimi]      NVARCHAR (100)  NULL,
+    [Njesia]        NVARCHAR (50)   NULL,
+    [DataSkadences] DATE            NULL,
+    [Cmimi]         DECIMAL (10, 2) NULL,
+    [Lloj]          NVARCHAR (20)   NULL,
+    [KaTVSH]        BIT             NOT NULL,
+    [Tipi]          NVARCHAR (50)   NULL,
+    [Barkod]        NVARCHAR (100)  NULL,
+    PRIMARY KEY CLUSTERED ([Id] ASC)
+);

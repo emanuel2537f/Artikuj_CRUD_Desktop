@@ -1,0 +1,26 @@
+C:\Users\emanu\source\repos\Artikul\Artikul\bin\Debug\Artikul.exe.config
+C:\Users\emanu\source\repos\Artikul\Artikul\bin\Debug\Artikul.exe
+C:\Users\emanu\source\repos\Artikul\Artikul\bin\Debug\Artikul.pdb
+C:\Users\emanu\source\repos\Artikul\Artikul\obj\Debug\Artikul.csproj.AssemblyReference.cache
+C:\Users\emanu\source\repos\Artikul\Artikul\obj\Debug\Artikul.Form1.resources
+C:\Users\emanu\source\repos\Artikul\Artikul\obj\Debug\Artikul.Properties.Resources.resources
+C:\Users\emanu\source\repos\Artikul\Artikul\obj\Debug\Artikul.csproj.GenerateResource.cache
+C:\Users\emanu\source\repos\Artikul\Artikul\obj\Debug\Artikul.csproj.CoreCompileInputs.cache
+C:\Users\emanu\source\repos\Artikul\Artikul\obj\Debug\Artikul.exe
+C:\Users\emanu\source\repos\Artikul\Artikul\obj\Debug\Artikul.pdb
+C:\Users\emanu\source\repos\Artikul\Artikul\bin\Debug\Guna.UI2.dll
+C:\Users\emanu\source\repos\Artikul\Artikul\obj\Debug\Artikul.csproj.Up2Date
+C:\Users\emanu\source\repos\Artikul\Artikul\obj\Debug\Artikul.exe.config
+C:\Users\emanu\OneDrive\Desktop\Program C#\Artikul\bin\Debug\Artikul.exe.config
+C:\Users\emanu\OneDrive\Desktop\Program C#\Artikul\bin\Debug\Artikul.exe
+C:\Users\emanu\OneDrive\Desktop\Program C#\Artikul\bin\Debug\Artikul.pdb
+C:\Users\emanu\OneDrive\Desktop\Program C#\Artikul\bin\Debug\Guna.UI2.dll
+C:\Users\emanu\OneDrive\Desktop\Program C#\Artikul\obj\Debug\Artikul.csproj.AssemblyReference.cache
+C:\Users\emanu\OneDrive\Desktop\Program C#\Artikul\obj\Debug\Artikul.exe.config
+C:\Users\emanu\OneDrive\Desktop\Program C#\Artikul\obj\Debug\Artikul.Form1.resources
+C:\Users\emanu\OneDrive\Desktop\Program C#\Artikul\obj\Debug\Artikul.Properties.Resources.resources
+C:\Users\emanu\OneDrive\Desktop\Program C#\Artikul\obj\Debug\Artikul.csproj.GenerateResource.cache
+C:\Users\emanu\OneDrive\Desktop\Program C#\Artikul\obj\Debug\Artikul.csproj.CoreCompileInputs.cache
+C:\Users\emanu\OneDrive\Desktop\Program C#\Artikul\obj\Debug\Artikul.csproj.Up2Date
+C:\Users\emanu\OneDrive\Desktop\Program C#\Artikul\obj\Debug\Artikul.exe
+C:\Users\emanu\OneDrive\Desktop\Program C#\Artikul\obj\Debug\Artikul.pdb
